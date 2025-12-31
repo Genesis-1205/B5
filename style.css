@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    *{
+    margin: 0 px;
+    padding: 0%;
+}
+body    {
+    font-family: 'Times New Roman', Times , serif ;
+    color   :   blue;
+}
+h1  {
+    color:aquamarine;
+}
+.dinhdang   {
+    color:gold;
+}
+#hello  {
+    color :pink;
+}
+ul>li{
+    color:red;
+}
+ul > li > a{
+    color:green;
+}
+</body>
+</html>
